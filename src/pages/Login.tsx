@@ -26,9 +26,9 @@ function Login() {
       setError("Email hoặc mật khẩu không đúng!");
       return;
     }
-
+    localStorage.setItem("currentUser", JSON.stringify(user.email));
     alert("Đăng nhập thành công!");
-    navigate("/home");
+    navigate("/");
   };
 
   return (
